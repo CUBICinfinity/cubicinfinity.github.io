@@ -50,6 +50,7 @@ a:hover, .tabs a:hover {
 
 img {
     width: 100%;
+    /*margin: auto;*/
     /*image-rendering: optimizeSpeed;
     image-rendering: -moz-crisp-edges;
     image-rendering: -o-crisp-edges;
@@ -73,6 +74,10 @@ li {
 
 .half {
     width: 50%;
+}
+.half-center {
+    width: 50%;
+    margin-left: 25%;
 }
 
 .tabs {
